@@ -1,0 +1,242 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* Main Container */
+
+.main-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Navigation Bar */
+
+.navbar {
+  max-width: 1240px;
+  margin: auto;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+
+/* Logo */
+
+.logo {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 7px;
+}
+
+/* Navigation Links */
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #666666;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #000000;
+}
+
+/* Demo Button */
+
+.demo-btn {
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.demo-btn:hover {
+  background-color: #444444;
+}
+
+/* Team Section */
+
+.team-section {
+  max-width: 1184px;
+  margin: 80px auto;
+  padding: 0 10px;
+}
+
+.team-section h1 {
+  font-size: 29px;
+  margin-bottom: 46px;
+  font-weight: 700;
+}
+
+/* Team Cards Container */
+
+.team-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+}
+
+/* Individual Card */
+
+.team-card {
+  border: 2px solid #dddddd;
+  border-radius: 23px;
+  padding: 36px;
+  min-height: 470px;
+  transition: 0.3s;
+}
+
+.team-card:hover {
+  border-color: #999999;
+  transform: translateY(-5px);
+}
+
+/* Profile Image */
+
+.profile-image {
+  width: 185px;
+  height: 185px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #eeeeee;
+  display: block;
+  margin: 0 auto 32px;
+}
+
+/* Member Name */
+
+.team-card h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* Description */
+
+.description {
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 48px;
+  margin-bottom: 18px;
+}
+
+/* Social Media Links */
+
+.social-links {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.social-links a {
+  color: #999999;
+  font-size: 21px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: #000000;
+}
+
+/* Book a Call Button */
+
+.call-btn {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 10px 17px;
+  border: none;
+  border-radius: 11px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.call-btn:hover {
+  background-color: #444444;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 25px;
+  }
+
+  .team-section {
+    padding: 0 25px;
+  }
+
+  .team-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .navbar {
+    height: auto;
+    padding: 25px 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .demo-btn {
+    padding: 10px 16px;
+  }
+
+  .team-section {
+    margin: 45px auto;
+    padding: 0 20px;
+  }
+
+  .team-section h1 {
+    margin-bottom: 30px;
+  }
+
+  .team-container {
+    grid-template-columns: 1fr;
+  }
+
+  .team-card {
+    padding: 30px;
+    min-height: auto;
+  }
+
+  .profile-image {
+    width: 180px;
+    height: 180px;
+  }
+}
